@@ -1,0 +1,17 @@
+.venv/
+runs/
+__pycache__/
+*.pyc
+original.toml
+proposed.toml
+inventory.json
+validation.txt
+proposed.txt
+*.plist
+.env
+*.mobiledevicepairing
+*.mobileprovision
+*.p12
+*.pem
+dist/
+build/
