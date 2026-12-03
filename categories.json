@@ -1,0 +1,19 @@
+{
+  "Social Media": "Facebook|Instagram|Snapchat|X|Threads|Reddit|TikTok|TruthSocial|Truth Social|Discord",
+  "Communication": "Messenger|WhatsApp|WhatsApp Messenger|Telegram|FaceTime|Voice|Contacts|Mail|Gmail|Yahoo Mail|Outlook|GIF Keyboard|GIPHY",
+  "Banking & Finance": "Chase|Capital One|PNC|Marcus|Discover|Barclays US|Barclays|Credit One|Credit One Bank|U.S. Bank|FNBPicayune|FNB Picayune|PremierBankcard|Premier Bankcard|MySynchrony|Upgrade|Affirm|Sezzle|PayPal|Venmo|Cash App|Rocket Money|myEquifax|MyBlock|IRS|Wallet (Apple)|Credit Karma|FNB Picayune Bank",
+  "Investing & Trading": "Robinhood|Webull|Fidelity|Public|thinkorswim|Principal|AdviceWorks|Coinbase|Crypto.com|Coinbase Wallet|Stocks|Kalshi|PrizePicks",
+  "Health & Fitness": "Health|Fitness|Watch|MyFitnessPal|Pillow|iHealth|iGluco|OptiPin|Himcules|MyTRT|TRT Calculator|Blood Donor|Walgreens|Pharmacy|GoodRx|Alabama Blue|Factor_",
+  "Shopping & Services": "Amazon|Amazon Shopping|eBay|Walmart|Costco|Temu|Etsy|Best Buy|Academy|Home Depot|Apple Store|Shop|Honey|DealsFinder|Upside|DoorDash|Uber Eats|Grubhub|FedEx|UPS|USPS Mobile|AT&T|My Spectrum|Alabama Power|AlabamaPower|GEICO Mobile|Sport Clips|Great Clips|Yellow Pages|HotStock|Lowe's",
+  "Smart Home": "Home|Apple Home|Google Home|Amazon Alexa|Ring|Blink|Neighbors|Meross|Govee Home|LED LAMP|SYLVANIA Smart WiFi|GHome|SmartHome|SmartHomeManager|Smart Home Manager|Smart Control|hOmeLabs|Hi-Smart AC|Midea Air|Roomba Home|ConnectLife|SmartHQ|Comfort-GEA|Comfort-GEA Appliances|PROBE PLUS|Comfort - GE Appliances|LG ThinQ",
+  "Automotive & Diagnostics": "PowerProbeLink|Power Probe Link|Curien|EEPV/EEDF700|FLIR One|ResistorAICalculator|Resistor AI Calculator|CARFAX|KBB|KBB.com-New|Matco Tools|Harbor Freight|Drive Smarter|KENWOOD|KENWOOD Device|Precision Hub|KENWOOD Dash Cam Manager|KBB.com - New & Used Car Prices",
+  "Work & Productivity": "Word|Excel|OneNote|OneDrive|Docs|Google Docs|Sheets|Google Sheets|Drive|Google Drive|Grammarly|Teams|Zoom|Files|Preview|Notes|Reminders|Calendar|Freeform|Journal|Netchex|boostCX|Amazon Business|CE on the go|Dropbox|HP|Keynote|Numbers|Pages",
+  "iOS Lab": "AltStore|Nyxian|Force Duo|LocalDevVPN|YouDash|CarScreen|Developer|TestFlight|Feedback|Clip|Delta|Andarium|rootshell",
+  "Artificial Intelligence": "ChatGPT|Claude|Gemini|Grok|Grok Bot|Siri",
+  "Tech & Security": "Geekbench 6|3DMark|CPU Z|CPU-Z|Speedtest|NordVPN|NordPass|NordLocker|LastPass|Tether|KeepConnect|RemoteDesktop|Remote Desktop|Audio|TinyComputers|Keep Connect Cloud Services|Passwords",
+  "Entertainment & Media": "Netflix|HBO Max|Paramount+|Prime Video|TV|Apple TV|YouTube TV|DIRECTV|Truth+|Music|Apple Music|Amazon Music|YouTube Music|Spotify|Pandora|SiriusXM|Shazam|iTunes Store|Audible|Books|Podcasts|News|Apple News|FOX10 News",
+  "Gaming": "PS App|PS Remote Play|Xbox|Game Pass|Nintendo Store|Games|Apple Games|Twitch|Civ VI|Civilization VI|Last War|X-Clash|Fate War|Townsmen|Townsmen-A Kingdom Rebuilt|BloonsTD6NETFLIX|Bloons TD 6|Bloons TD 6 Netflix|HexDefense|Raid Rush|Fieldrunners2|Fieldrunners 2|BricksBallCrusher|Bricks Ball Crusher|UnGodly|NITELORE|X-Plane|Airplane Pro|Flightstick|Okirama|Reactor",
+  "Travel & Weather": "Maps|Apple Maps|Google Maps|Google Earth|Street View|Uber|Enterprise|Carnival HUB|Weather|Apple Weather|Mercury|FOX10Weather|FOX10 Weather|The Weather Channel|TheWeatherChannel|Liveuamap",
+  "Science & Aviation": "Radiacode|phyphox|Sky Guide|CellWalk|DJI Fly|B4UFLY|Flightradar24",
+  "Utilities & Creative": "Clock|Find My|Tips|Safari|Firefox|Google|GoogleTranslate|Google Translate|Translator|Translate|Apple Translate|Widgetsmith|Hdqwalls|Photo Splash|Playground|Fineliner|Calculator|Compass|Measure|Magnifier|Voice Memos|Shortcuts|iMovie|GarageBand|Clips"
+}
